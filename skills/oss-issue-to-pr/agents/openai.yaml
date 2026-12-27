@@ -1,0 +1,4 @@
+interface:
+  display_name: "开源贡献 · 从 Issue 到 PR"
+  short_description: "筛选开源 Bug，查重并本地复现，验证修复后按上游规范提交 PR"
+  default_prompt: "使用 $oss-issue-to-pr 在当前仓库寻找一个可复现的 Bug，核对已有 PR，修复前和提交前分别向我确认。"

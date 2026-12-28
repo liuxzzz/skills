@@ -1,0 +1,4 @@
+interface:
+  display_name: "行业日报"
+  short_description: "按指定时间窗口核实行业动态，合并重复报道并生成带来源的日报"
+  default_prompt: "使用 $industry-daily 整理我关注行业的最新动态，注明统计窗口和原始来源。"

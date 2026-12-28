@@ -1,0 +1,4 @@
+interface:
+  display_name: "极简技术图解"
+  short_description: "用低饱和色块和清晰的连线表达流程、系统边界与双向交互"
+  default_prompt: "使用 $anthropic-diagrams 把当前机制整理成一张可编辑的技术流程图，核对每条连线。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术博客创作"
+  short_description: "将讨论、源码和实验整理为技术文章，检查图文关系与站点预览"
+  default_prompt: "使用 $technical-blog 把这次技术讨论写成一篇有源码依据的文章，先交付草稿。"

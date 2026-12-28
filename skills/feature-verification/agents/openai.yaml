@@ -1,0 +1,4 @@
+interface:
+  display_name: "功能验证与验收"
+  short_description: "复现用户问题，验证真实入口、写入回查、异步任务和交付证据"
+  default_prompt: "使用 $feature-verification 重跑原始步骤和反例，区分已验证的结果与仍未覆盖的环节。"

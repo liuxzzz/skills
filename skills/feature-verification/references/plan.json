@@ -1,0 +1,20 @@
+{
+  "run": "demo-01",
+  "target": "test/roles",
+  "version": "fixture-v1",
+  "checks": {
+    "ui": "admin",
+    "write": {
+      "role": "admin"
+    },
+    "job": {
+      "terminal": "succeeded",
+      "outcome": "playable",
+      "source": "fixture"
+    },
+    "facts": [
+      "change",
+      "proof"
+    ]
+  }
+}

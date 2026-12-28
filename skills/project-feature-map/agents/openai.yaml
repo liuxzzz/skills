@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目功能地图"
+  short_description: "从用户症状定位真实操作入口、源码调用链、跨仓依赖和回归测试"
+  default_prompt: "使用 $project-feature-map 从当前问题出发，定位入口、关键源码和定向测试，先只做排查。"

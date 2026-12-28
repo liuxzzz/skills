@@ -1,0 +1,44 @@
+{
+  "run": "demo-01",
+  "target": "test/roles",
+  "version": "fixture-v1",
+  "checks": {
+    "ui": {
+      "source": "browser",
+      "action": "save and refresh",
+      "before": "member",
+      "after": "admin",
+      "errors": []
+    },
+    "write": {
+      "source": "live",
+      "id": "temporary-1",
+      "read_id": "temporary-1",
+      "before": {
+        "role": "member"
+      },
+      "readback": {
+        "role": "admin"
+      },
+      "restored": {
+        "role": "member"
+      }
+    },
+    "job": {
+      "id": "job1",
+      "result_id": "job1",
+      "submits": 1,
+      "states": [
+        "running",
+        "succeeded"
+      ],
+      "polls_after_terminal": 0,
+      "outcome": "playable",
+      "source": "fixture"
+    },
+    "facts": {
+      "change": "fixture:diff",
+      "proof": "fixture:check"
+    }
+  }
+}
